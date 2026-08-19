@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BarberAgenda</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+
+    <div class="cabecalho">
+        <div class="logo">✂️</div>
+
+        <div>
+            <h1>BarberAgenda</h1>
+            <p>Agende seu horário de forma rápida</p>
+        </div>
+    </div>
+
+
+    <div class="area-agendamento">
+
+        <h2>Agendar horário</h2>
+
+        <form id="agendamentoForm">
+
+            <label for="nome">Nome</label>
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Digite seu nome"
+                required
+            >
+
+
+            <label for="servico">Serviço</label>
+
+            <select id="servico" required>
+
+                <option value="">
+                    Selecione um serviço
+                </option>
+
+                <option value="Corte de Cabelo">
+                    ✂️ Corte de Cabelo
+                </option>
+
+                <option value="Barba">
+                    🧔 Barba
+                </option>
+
+                <option value="Corte + Barba">
+                    ✂️ Corte + Barba
+                </option>
+
+            </select>
+
+
+            <div class="linha">
+
+                <div class="campo">
+
+                    <label for="data">
+                        Data
+                    </label>
+
+                    <input
+                        type="date"
+                        id="data"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="hora">
+                        Horário
+                    </label>
+
+                    <input
+                        type="time"
+                        id="hora"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="botao-agendar"
+            >
+                📅 Agendar horário
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <div class="area-lista">
+
+        <div class="titulo-agendamentos">
+
+            <div>
+                <h2>Meus Agendamentos</h2>
+
+                <p>
+                    Horários agendados
+                </p>
+            </div>
+
+            <span class="status">
+                ● Agendados
+            </span>
+
+        </div>
+
+
+        <ul id="listaAgendamentos"></ul>
+
+    </div>
+
+</div>
+
+
+    <div id="mensagemSucesso" class="modal">
+
+        <div class="modal-conteudo">
+
+            <div class="icone">✓</div>
+
+            <h2>Agendamento confirmado!</h2>
+
+            <p>
+                Seu horário foi agendado com sucesso.
+            </p>
+
+            <button
+                type="button"
+                onclick="fecharMensagem()"
+            >
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
